@@ -1,0 +1,250 @@
+name: flutter_clean_architecture
+description: "Flutter Clean Architecture Boilerplate"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+
+  # Path Provider
+  path_provider: ^2.1.2
+  provider: ^6.1.1
+
+  # Localizations
+  flutter_localizations:
+    sdk: flutter
+
+  # Dependency Injection
+  get_it: ^9.3.0
+
+  # Remote Data Source
+  dio: ^5.4.1
+  http: ^1.2.1
+  retrofit: ^4.1.0
+  retrofit_generator: ^8.1.0
+  json_annotation: ^4.8.1
+  json_serializable: ^6.7.1
+
+  # Build Generator
+  build_runner: ^2.4.8
+
+  # Shared Preferences
+  shared_preferences: ^2.2.2
+
+  # Hive Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  hive_generator: ^2.0.1
+
+  # Sqlite Database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Bloc State Management
+  flutter_bloc: ^9.1.2
+
+  # For Testing Class
+  equatable: ^3.0.0
+
+  # Permission Handler
+  permission_handler: ^13.1.1
+
+  # Toast
+  toastification: ^3.2.2
+
+  # Logger Interceptor
+  pretty_dio_logger: ^1.3.1
+
+  # Image Loader
+  flutter_image: ^4.1.11
+
+  # Paging
+  infinite_scroll_pagination: ^6.0.0
+
+  # Splash Screen
+  flutter_native_splash: ^2.4.2
+
+  # Intl
+  intl: ^0.20.2
+
+  # Glass Container
+  glass: ^3.0.1
+
+  # List Slideable
+  flutter_slidable: ^4.0.3
+
+  # HTML Viewer
+  flutter_html: ^3.0.0-beta.2
+  webview_flutter_android: ^4.14.1
+  webview_flutter_wkwebview: ^3.13.1
+
+  # Share Content
+  share_plus: ^13.3.1
+
+  # Image Picker
+  image_picker: ^1.0.7
+
+  # File Picker
+  file_picker: ^13.5.0
+
+  # Video Player
+  video_player: ^2.8.6
+
+  # Web View
+  webview_flutter: ^4.7.0
+
+  # Skeleton Loading
+  skeletonizer: ^3.0.0
+
+  # Coach Mark
+  tutorial_coach_mark: ^1.2.11
+
+  # Staggered View
+  flutter_staggered_grid_view: ^0.7.0
+  calendar_date_picker2: ^4.0.0
+
+  # Page Indicator
+  smooth_page_indicator: ^3.0.0
+
+  # Deep Links
+  app_links: ^7.2.2
+
+  # Firebase
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
+  cloud_firestore: ^7.2.0
+
+  # GraphQL
+  graphql_flutter: ^5.1.2
+
+  # Notification
+  flutter_local_notifications: ^23.0.4
+
+  # Timezone
+  flutter_timezone: ^5.1.1
+  timezone: ^0.11.2
+
+  # Device Info
+  device_info_plus: ^13.3.0
+
+  # Load SVG
+  flutter_svg: ^2.0.14
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # App Icon
+  flutter_launcher_icons: ^0.14.4
+
+dependency_overrides:
+  html: 0.15.6
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon_square.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/icon_foreground.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo_white.png
+    - assets/images/logo_black.png
+    - assets/images/logo_icon.png
+    - assets/images/logo_icon_white.png
+    - assets/images/logo_icon_black.png
+    - assets/icons/hris/logo.png
+    - assets/icons/hris/logo_only.png
+    - assets/icons/hris/dashboard.svg
+    - assets/icons/hris/attendance.svg
+    - assets/icons/hris/correction.svg
+    - assets/icons/hris/leave.svg
+    - assets/icons/hris/overtime.svg
+    - assets/icons/hris/claim.svg
+    - assets/icons/hris/business_trip.svg
+    - assets/icons/hris/organization.svg
+    - assets/icons/hris/announcement.svg
+    - assets/icons/hris/terms_policy.svg
+    - assets/icons/hris/employees.svg
+    - assets/icons/hris/terms_policy.svg
+    - assets/icons/hris/subscriptions.svg
+
+  fonts:
+   - family: Poppins
+     fonts:
+       - asset: assets/fonts/poppins/Poppins-Regular.otf
+         weight: 400
+       - asset: assets/fonts/poppins/Poppins-Italic.otf
+         weight: 400
+         style: italic
+       - asset: assets/fonts/poppins/Poppins-Medium.otf
+         weight: 500
+       - asset: assets/fonts/poppins/Poppins-SemiBold.otf
+         weight: 600
+       - asset: assets/fonts/poppins/Poppins-Bold.otf
+         weight: 700
+       - asset: assets/fonts/poppins/Poppins-ExtraBold.otf
+         weight: 800
+   - family: Cormorant Garamond
+     fonts:
+       - asset: assets/fonts/garamond/CormorantGaramond-Regular.ttf
+         weight: 400
+       - asset: assets/fonts/garamond/CormorantGaramond-Italic.ttf
+         weight: 400
+         style: italic
+       - asset: assets/fonts/garamond/CormorantGaramond-Medium.ttf
+         weight: 500
+       - asset: assets/fonts/garamond/CormorantGaramond-SemiBold.ttf
+         weight: 600
+       - asset: assets/fonts/garamond/CormorantGaramond-Bold.ttf
+         weight: 700
+   - family: Outfit
+     fonts:
+       - asset: assets/fonts/outfit/Outfit-Regular.ttf
+         weight: 400
+       - asset: assets/fonts/outfit/Outfit-Medium.ttf
+         weight: 500
+       - asset: assets/fonts/outfit/Outfit-SemiBold.ttf
+         weight: 600
+       - asset: assets/fonts/outfit/Outfit-Bold.ttf
+         weight: 700
+       - asset: assets/fonts/outfit/Outfit-ExtraBold.ttf
+         weight: 800
+   - family: Raleway
+     fonts:
+       - asset: assets/fonts/raleway/Raleway-Regular.ttf
+         weight: 400
+       - asset: assets/fonts/raleway/Raleway-Italic.ttf
+         weight: 400
+         style: italic
+       - asset: assets/fonts/raleway/Raleway-Medium.ttf
+         weight: 500
+       - asset: assets/fonts/raleway/Raleway-SemiBold.ttf
+         weight: 600
+       - asset: assets/fonts/raleway/Raleway-Bold.ttf
+         weight: 700
+       - asset: assets/fonts/raleway/Raleway-ExtraBold.ttf
+         weight: 800
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/splash_icon_black.png
+  color_dark: "#09090B"
+  image_dark: assets/images/splash_icon_white.png
+  android_12:
+    image: assets/images/splash_icon_black.png
+    color: "#FFFFFF"
+    image_dark: assets/images/splash_icon_white.png
+    color_dark: "#09090B"
+  android: true
+  ios: true
+  web: true
